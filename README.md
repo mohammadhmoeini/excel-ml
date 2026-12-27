@@ -1,8 +1,12 @@
-# Excel ML
+# Excel Machine Learning: Compare Models on Any Excel File
 
-Give it an Excel file. It trains many machine learning models, compares them, and
-saves graphs and an Excel report. I am a chemistry student learning machine
-learning, and this is made for small lab datasets.
+A Python tool that trains and compares up to 10 machine learning models on
+your Excel or CSV data. It works for regression and classification, and saves
+graphs and an Excel report. Made for small chemistry and lab datasets.
+
+Made by [Mohammad Hassan Moeini](https://mohammadhmoeini.github.io), a
+chemistry master's student at Shahid Beheshti University who is learning
+machine learning.
 
 ![Model comparison](example_results/regression/1_model_comparison.png)
 
